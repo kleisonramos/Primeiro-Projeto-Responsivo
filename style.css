@@ -1,0 +1,145 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin-top: 47px;
+    margin-left: 42px;
+}
+
+.link-header {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0.875px;
+    color: #17233D;
+    margin-right: 32px;
+    cursor: pointer;
+}
+
+.button-header {
+    width: 124px;
+    height: 51px;
+    background: #6FBF44;
+    border: 1px solid #4CB538;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 1px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+/* REGRAS DESKTOP - AQUI */
+main {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.logo-img {
+    margin: 163px 0 0 121px;
+    width: 534px;
+    flex-shrink: 0;
+}
+
+section {
+    margin-left: 85px;
+    width: 493px;
+    flex: 1;
+    min-width: 300px;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.596154px;
+    color: #161A49;
+}
+
+p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    color: #4B505A;
+    margin-top: 47px;
+    margin-bottom: 55px;
+}
+
+.link-learn-more {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 1px;
+    color: #6FBF44;
+    cursor: pointer;
+}
+
+/* REGRAS MOBILE - AQUI */
+@media screen and (max-width: 600px) {
+    main {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+    }
+    
+    .logo-img {
+        margin: 20px auto 0;
+        width: 100%;
+        max-width: 350px;
+        order: 2;
+    }
+    
+    section {
+        width: 100%;
+        margin-left: 0;
+        order: 1;
+        text-align: center;
+    }
+    
+    h1 {
+        font-size: 36px;
+        line-height: 48px;
+    }
+    
+    p {
+        font-size: 14px;
+        margin-top: 24px;
+        margin-bottom: 32px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        margin-top: 20px;
+        margin-left: 20px;
+        margin-right: 20px;
+        display: flex;
+        justify-content: flex-end;  /* ← Muda de space-between para flex-end */
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .link-header {
+        display: none;  /* Esconde os links */
+    }
+    
+    .button-header {
+        width: auto;
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    main {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+    }
+}
